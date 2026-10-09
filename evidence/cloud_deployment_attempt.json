@@ -13,7 +13,8 @@
   "create_result": {
     "status": "Failure",
     "error_code": "FeatureNotAvailable",
-    "message": "Access is forbidden. You do not have permission to access this resource"
+    "message": "Access is forbidden. You do not have permission to access this resource",
+    "portal_confirmation": "Creating Lakehouse isn't currently supported in this workspace. Ask your Fabric admin to turn on settings allowing users to start Fabric trials and to create Lakehouse, and then try again."
   },
   "conclusion": "The Syracuse account authenticates successfully, but its Personal workspace does not permit Fabric Lakehouse creation. Live OneLake, notebook, SQL endpoint, semantic-model refresh and report evidence require a Fabric-enabled workspace/capacity."
 }
