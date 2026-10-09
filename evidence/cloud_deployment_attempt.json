@@ -1,0 +1,19 @@
+{
+  "attempted_at_utc": "2026-10-09T06:05:07Z",
+  "fabric_cli_version": "1.7.0",
+  "authentication_verified": true,
+  "account_identifier_saved": false,
+  "workspace": {
+    "display_name": "My workspace",
+    "type": "Personal",
+    "capacity_assignment_progress": "Completed",
+    "admin_role_verified": true
+  },
+  "requested_item": "ArchitPortfolioRetail.Lakehouse",
+  "create_result": {
+    "status": "Failure",
+    "error_code": "FeatureNotAvailable",
+    "message": "Access is forbidden. You do not have permission to access this resource"
+  },
+  "conclusion": "The Syracuse account authenticates successfully, but its Personal workspace does not permit Fabric Lakehouse creation. Live OneLake, notebook, SQL endpoint, semantic-model refresh and report evidence require a Fabric-enabled workspace/capacity."
+}

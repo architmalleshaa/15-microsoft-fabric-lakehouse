@@ -28,6 +28,8 @@ Implement a real Microsoft Fabric workspace using OneLake, a Lakehouse, ingestio
 
 Run `make validate` or `make evidence`. Authenticated deployment remains a separate `verified_live` step and does not block accurate implementation wording.
 
+The Fabric CLI authenticated successfully on 2026-10-09, but the available Personal workspace returned `FeatureNotAvailable` when creating a Lakehouse. The redacted receipt is saved at `evidence/cloud_deployment_attempt.json`. A Fabric-enabled workspace or capacity is required for live execution.
+
 ## Delivery method
 
 The project uses a prioritized backlog, sprint goals, acceptance criteria,

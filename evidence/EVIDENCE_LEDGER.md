@@ -12,4 +12,5 @@ Implementation and local tests are recorded independently from authenticated Fab
 ## Review log
 
 - 2026-10-08: Project scaffold created.
+- 2026-10-09: Fabric CLI authentication verified; Lakehouse creation was blocked by `FeatureNotAvailable` in the only available Personal workspace. See `cloud_deployment_attempt.json`.
 - 2026-10-08: Fabric deployment package, notebook, SQL and DAX assets passed four local tests; no live workspace claim recorded.
