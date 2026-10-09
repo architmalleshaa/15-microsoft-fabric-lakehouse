@@ -1,0 +1,43 @@
+{
+  "project": "Microsoft Fabric Retail Lakehouse",
+  "status": "planned",
+  "created": "2026-10-08",
+  "claims": {
+    "Microsoft_Fabric": {
+      "status": "planned",
+      "requirements": [
+        "actual Fabric workspace artifacts exist",
+        "successful run or refresh evidence saved"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "OneLake": {
+      "status": "planned",
+      "requirements": [
+        "data landed in OneLake",
+        "storage paths and ownership documented"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "Fabric_Lakehouse": {
+      "status": "planned",
+      "requirements": [
+        "tables created and queried",
+        "Lakehouse and SQL endpoint behavior explained"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "semantic_model": {
+      "status": "planned",
+      "requirements": [
+        "measures documented and reconciled",
+        "report or model export saved"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    }
+  }
+}
