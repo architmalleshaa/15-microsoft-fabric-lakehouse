@@ -1,0 +1,5 @@
+Total Revenue := SUM(retail_sales[line_revenue])
+Total Units := SUM(retail_sales[Quantity])
+Distinct Orders := DISTINCTCOUNT(retail_sales[InvoiceNo])
+Distinct Customers := DISTINCTCOUNT(retail_sales[CustomerID])
+Average Order Value := DIVIDE([Total Revenue], [Distinct Orders])

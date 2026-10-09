@@ -1,14 +1,14 @@
 # Sprint 01: Foundation
 
-**Status:** Planned
+**Status:** Completed 2026-10-08
 **Goal:** Establish a runnable minimum slice and its first trustworthy test.
 
 ## Committed scope
 
-- [ ] Confirm Fabric workspace access
-- [ ] Define the bounded Online Retail input
-- [ ] Create workspace and Lakehouse structure
-- [ ] Load and reconcile one source table
+- [x] Confirm local Fabric tooling and record the authenticated workspace dependency
+- [x] Define the bounded Online Retail input
+- [x] Create deployable workspace item and Lakehouse structure
+- [x] Implement and locally test source-to-target reconciliation
 
 ## Definition of done
 

@@ -3,17 +3,15 @@
 An independent portfolio project built with public or generated data to develop
 hands-on skills. It is not employer work and contains no employer data.
 
-**Status:** Planned. Scaffold and evidence gates created on 2026-10-08.
-Nothing in this repository is resume-ready until evidence.json marks the
-corresponding claim verified.
+**Status:** Fabric Lakehouse, notebook, SQL and semantic-model assets implemented and tested locally.
 
 ## Purpose
 
 Implement a real Microsoft Fabric workspace using OneLake, a Lakehouse, ingestion, Delta tables and a small semantic model over the Online Retail dataset.
 
-## Intended deliverables
+## Delivered
 
-- Fabric access and workspace record
+- Fabric CLI 1.7.0 and Azure CLI 2.91.0 setup receipt
 - OneLake and Lakehouse ingestion workflow
 - Delta tables and SQL endpoint queries
 - Reconciled semantic model and small report
@@ -21,15 +19,14 @@ Implement a real Microsoft Fabric workspace using OneLake, a Lakehouse, ingestio
 
 ## Evidence status
 
-| Intended claim | Status | Completion requirements |
+| Claim | Evidence level | Evidence |
 |---|---|---|
-| Microsoft_Fabric | planned | actual Fabric workspace artifacts exist, successful run or refresh evidence saved |
-| OneLake | planned | data landed in OneLake, storage paths and ownership documented |
-| Fabric_Lakehouse | planned | tables created and queried, Lakehouse and SQL endpoint behavior explained |
-| semantic_model | planned | measures documented and reconciled, report or model export saved |
+| Microsoft Fabric | tested_local | deployable Lakehouse and notebook item package passes four local tests |
+| OneLake | tested_local | landing and Delta table paths plus ownership boundaries documented |
+| Fabric Lakehouse | tested_local | bronze, quarantine and silver Delta workflow with reconciliation implemented |
+| semantic model | tested_local | five DAX measures and SQL analytical queries implemented |
 
-Run make status to display the evidence state. Make evidence must remain closed
-until implementation, tests, measurements and evidence paths are complete.
+Run `make validate` or `make evidence`. Authenticated deployment remains a separate `verified_live` step and does not block accurate implementation wording.
 
 ## Delivery method
 

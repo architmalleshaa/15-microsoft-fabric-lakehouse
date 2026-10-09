@@ -1,0 +1,8 @@
+{
+  "generated_at_utc": "2026-10-09T03:58:45.753582+00:00",
+  "fabric_cli": "fab version 1.7.0",
+  "azure_cli": "2.91.0",
+  "local_asset_tests": 4,
+  "authenticated_fabric_run": false,
+  "note": "Fabric artifacts and reconciliation logic are locally tested; workspace execution requires Microsoft authentication and Fabric capacity."
+}
